@@ -1,8 +1,10 @@
-**This page is in progress.**
+# This page is in progress 
 
-The Ontology Operations Team (OOT) has been working on a standard workflow to identify and define fields and values used in the first instance of the Tree of Sex database.
+# Data change workflows by ToS Ontology Operations Team
 
-The *Minimal ToS1 Ontology* was derived from the initial workflow used by the ToS-OOT as summarised in the figure below.
+The Tree of Sex Ontology Operations Team (OOT) has been working on a standard workflow to identify and define fields and values used in the first instance of the Tree of Sex database.
+
+The *Minimal ToS-1 Ontology* was derived from the initial workflow used by the ToS-OOT as summarised in the figure below.
 ![ToS1-Definitions](https://github.com/Tree-of-Sex/ToS-Ontology/assets/13206220/9ced3753-eb26-48df-ad68-4434c81d501a)
 
 
