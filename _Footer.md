@@ -1,0 +1,1 @@
+Join the Tree of Sex Consortium as one of our Ontology Curators!   [Contact us!](https://github.com/Tree-of-Sex/ToS-Ontology/issues/new/choose)
