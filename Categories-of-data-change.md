@@ -1,5 +1,6 @@
 **This page is in progress.**
 
+Minimal ToS1 Ontology - [Initial workflow](https://docs.google.com/presentation/d/1aH1LOoiwBJg6BE2px-ZzYfUG3hUQYXdK5vE9TZUfmzg/edit#slide=id.g2cc4729237a_0_271)
 ![ToS1-Definitions](https://github.com/Tree-of-Sex/ToS-Ontology/assets/13206220/9ced3753-eb26-48df-ad68-4434c81d501a)
 ![Click to redirect](https://docs.google.com/presentation/d/1aH1LOoiwBJg6BE2px-ZzYfUG3hUQYXdK5vE9TZUfmzg/edit#slide=id.g2cc4729237a_0_271)
 
