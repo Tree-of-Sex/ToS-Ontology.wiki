@@ -1,4 +1,9 @@
-# This page is in progress 
+# This page is in progress
+
+When requesting a new term for ToSO, please select one of the categories as defined below:
+- **new_definition** = no ontologies have a definition suitable for ToS.
+- **existing_definition** = a suitable definition is available in an [existing ontology](https://www.ebi.ac.uk/ols4/).
+ 
 
 # Data change workflows by ToS Ontology Operations Team
 
